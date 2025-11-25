@@ -10,19 +10,13 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <style>
-        /* Estilos personalizados */
-        .category-card:hover {
-            transform: scale(1.05);
-            transition: 0.3s ease;
-        }
-
         .product-card img {
-            height: 220px;
+            height: 230px;
             object-fit: cover;
         }
 
         .hero {
-            height: 70vh;
+            height: 60vh;
             background: url('https://images.unsplash.com/photo-1556228578-0f823f26a5c2') center/cover no-repeat;
             display: flex;
             align-items: center;
@@ -32,16 +26,16 @@
         }
 
         .hero h1 {
-            font-size: 3.2rem;
+            font-size: 3rem;
         }
 
         @media (max-width: 768px) {
             .hero {
-                height: 50vh;
+                height: 40vh;
             }
 
             .hero h1 {
-                font-size: 2rem;
+                font-size: 1.8rem;
             }
         }
     </style>
@@ -52,14 +46,28 @@
     <!-- NAVBAR -->
     <nav class="navbar navbar-expand-lg bg-dark navbar-dark fixed-top">
         <div class="container">
-            <a class="navbar-brand fw-bold" href="#">Neon y MDF MX</a>
+            <a class="navbar-brand fw-bold" href="index.html">Neon y MDF MX</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
 
             <div id="navbarNav" class="collapse navbar-collapse justify-content-end">
                 <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link" href="#categorias">Categorías</a></li>
+
+                    <!-- Dropdown Categorías -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Categorías
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Negocios</a></li>
+                            <li><a class="dropdown-item" href="#">Fútbol</a></li>
+                            <li><a class="dropdown-item" href="#">Caricaturas</a></li>
+                            <li><a class="dropdown-item" href="#">Feliz Cumpleaños</a></li>
+                            <li><a class="dropdown-item" href="#">Navidad</a></li>
+                        </ul>
+                    </li>
+
                     <li class="nav-item"><a class="nav-link" href="#productos">Catálogo</a></li>
                     <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
                 </ul>
@@ -68,119 +76,38 @@
     </nav>
 
     <!-- HERO -->
-    <section class="hero mt-5">
-        <div class="text-center">
-            <h1 class="fw-bold">Letreros Neón, MDF y Acrílico</h1>
-            <p class="fs-4">Personalizados para tu negocio o evento</p>
-            <a href="#productos" class="btn btn-primary btn-lg mt-3">Ver Catálogo</a>
-        </div>
-    </section>
+    <section class="hero mt-5" style="
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('img/fondo.png') center/cover no-repeat;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-shadow: 0 0 15px black;
+">
+    <div class="text-center">
+        <h1 class="fw-bold">Letreros Neón, MDF y Acrílico</h1>
+        <p class="fs-4">Personalizados para cualquier ocasión</p>
+        <a href="#productos" class="btn btn-primary btn-lg mt-3">Ver Catálogo</a>
+    </div>
+</section>
 
-    <!-- CATEGORÍAS -->
-    <section id="categorias" class="container py-5">
-        <h2 class="text-center mb-4 fw-bold">Categorías</h2>
 
-        <div class="row g-4">
-            <div class="col-md-4">
-                <div class="card category-card shadow">
-                    <img src="https://images.unsplash.com/photo-1556228572-0d57e21795a7"
-                        class="card-img-top" alt="Neón">
-                    <div class="card-body text-center">
-                        <h5 class="fw-bold">Letreros Neón</h5>
-                    </div>
-                </div>
-            </div>
 
-            <div class="col-md-4">
-                <div class="card category-card shadow">
-                    <img src="https://images.unsplash.com/photo-1576306469052-019a5e6f52f8"
-                        class="card-img-top" alt="MDF">
-                    <div class="card-body text-center">
-                        <h5 class="fw-bold">Letreros en MDF</h5>
-                    </div>
-                </div>
-            </div>
 
-            <div class="col-md-4">
-                <div class="card category-card shadow">
-                    <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26"
-                        class="card-img-top" alt="Acrílico">
-                    <div class="card-body text-center">
-                        <h5 class="fw-bold">Letreros Acrílicos</h5>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
     <!-- PRODUCTOS -->
     <section id="productos" class="container py-5">
-        <h2 class="text-center mb-4 fw-bold">Catálogo de Productos</h2>
+        <h2 class="text-center mb-4 fw-bold">Catálogo de Imágenes</h2>
 
-        <div class="row g-4">
-
-            <!-- PRODUCTO 1 -->
-            <div class="col-md-4">
-                <div class="card product-card shadow">
-                    <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d"
-                        class="card-img-top" alt="Neon 1">
-                    <div class="card-body">
-                        <h5 class="card-title fw-bold">Letrero Neón Personalizado</h5>
-                        <p class="text-muted">Desde $1,800 MXN</p>
-                        <button class="btn btn-primary w-100" data-bs-toggle="modal"
-                            data-bs-target="#productoModal">Ver más</button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- PRODUCTO 2 -->
-            <div class="col-md-4">
-                <div class="card product-card shadow">
-                    <img src="https://images.unsplash.com/photo-1579547621706-1a9c79d5aa48"
-                        class="card-img-top" alt="MDF">
-                    <div class="card-body">
-                        <h5 class="card-title fw-bold">Letrero MDF Corte Láser</h5>
-                        <p class="text-muted">Desde $350 MXN</p>
-                        <button class="btn btn-primary w-100" data-bs-toggle="modal"
-                            data-bs-target="#productoModal">Ver más</button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- PRODUCTO 3 -->
-            <div class="col-md-4">
-                <div class="card product-card shadow">
-                    <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5"
-                        class="card-img-top" alt="Acrílico">
-                    <div class="card-body">
-                        <h5 class="card-title fw-bold">Letrero Acrílico Premium</h5>
-                        <p class="text-muted">Desde $900 MXN</p>
-                        <button class="btn btn-primary w-100" data-bs-toggle="modal"
-                            data-bs-target="#productoModal">Ver más</button>
-                    </div>
-                </div>
-            </div>
+        <div id="productosContainer" class="row g-4">
+            <!-- JS generará las tarjetas aquí -->
         </div>
     </section>
 
-    <!-- MODAL PRODUCTO -->
-    <div class="modal fade" id="productoModal">
-        <div class="modal-dialog modal-lg">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title">Detalles del Producto</h5>
-                    <button class="btn-close" data-bs-dismiss="modal"></button>
-                </div>
-
-                <div class="modal-body">
-                    <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d"
-                        class="img-fluid mb-3 rounded">
-                    <p><strong>Descripción:</strong> Letrero personalizado en neón con luz LED de alta duración.</p>
-                    <p><strong>Precio:</strong> Desde $1,800 MXN</p>
-                </div>
-            </div>
-        </div>
-    </div>
+    <!-- MODALES GENERADOS DINÁMICAMENTE -->
+    <div id="modalsContainer"></div>
 
     <!-- CONTACTO -->
     <section id="contacto" class="bg-dark text-white text-center py-4">
@@ -192,6 +119,70 @@
     <footer class="text-center py-3 bg-light">
         <small>© 2025 Neon & MDF MX | Todos los derechos reservados</small>
     </footer>
+
+    <!-- JS PRODUCTOS DINÁMICOS -->
+    <script>
+        const productos = [
+            { titulo: "América", img: "america.jpeg", material: "Acrílico", precio: 10 },
+            { titulo: "Avengers", img: "avengers.jpg", material: "MDF", precio: 10 },
+            { titulo: "Barber Shop", img: "barber.jpg", material: "Acrílico", precio: 10 },
+            { titulo: "Batman", img: "barman.jpg", material: "MDF", precio: 10 },
+            { titulo: "Cerveza", img: "cerveza.jpg", material: "Acrílico", precio: 10 },
+            { titulo: "Chivas", img: "chivas.jpeg", material: "Acrílico", precio: 10 },
+            { titulo: "FC Barcelona", img: "escudo-barca.jpg", material: "MDF", precio: 10 },
+            { titulo: "Flash", img: "flash.jpg", material: "Acrílico", precio: 10 },
+            { titulo: "Darth Vader", img: "galaxias.jpg", material: "MDF", precio: 10 },
+            { titulo: "León FC", img: "leon.jpeg", material: "Acrílico", precio: 10 },
+            { titulo: "Navidad", img: "navidad.jpg", material: "MDF", precio: 10 },
+            { titulo: "Videojuegos", img: "videojuegos.jpg", material: "Acrílico", precio: 10 }
+        ];
+
+        const contenedor = document.getElementById("productosContainer");
+        const modalsContainer = document.getElementById("modalsContainer");
+
+        productos.forEach((p, index) => {
+
+            // CARD
+            contenedor.innerHTML += `
+                <div class="col-md-4">
+                    <div class="card product-card shadow" data-bs-toggle="modal" data-bs-target="#modal${index}">
+                        <img src="img/${p.img}" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">${p.titulo}</h5>
+                            <p class="text-muted">Material: ${p.material}</p>
+                            <p class="text-muted">Precio: $${p.precio} MXN</p>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            // MODAL
+            modalsContainer.innerHTML += `
+                <div class="modal fade" id="modal${index}" tabindex="-1">
+                    <div class="modal-dialog modal-dialog-centered">
+                        <div class="modal-content">
+
+                            <div class="modal-header">
+                                <h5 class="modal-title">${p.titulo}</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                            </div>
+
+                            <div class="modal-body text-center">
+                                <img src="img/${p.img}" class="img-fluid rounded mb-3">
+                                <p><strong>Material:</strong> ${p.material}</p>
+                                <p><strong>Precio:</strong> $${p.precio} MXN</p>
+                            </div>
+
+                            <div class="modal-footer">
+                                <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            `;
+        });
+    </script>
 
     <!-- BOOTSTRAP JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>

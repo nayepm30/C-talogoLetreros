@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categoría - Fútbol</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        .product-card img {
+            height: 250px;
+            width: 100%;
+            object-fit: cover;
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+        }
+
+        .product-card {
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: scale(1.03);
+        }
+
+        .tag {
+            background: #0d6efd;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 5px;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Neon y MDF MX</a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div id="navbarNav" class="collapse navbar-collapse justify-content-end">
+                <ul class="navbar-nav">
+
+                    <!-- Dropdown de Categorías -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Categorías</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="negocios.html">Negocios</a></li>
+                            <li><a class="dropdown-item" href="futbol.html">Fútbol</a></li>
+                            <li><a class="dropdown-item" href="caricaturas.html">Caricaturas</a></li>
+                            <li><a class="dropdown-item" href="cumple.html">Feliz Cumpleaños</a></li>
+                            <li><a class="dropdown-item" href="navidad.html">Navidad</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#contacto">Contacto</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CONTENIDO -->
+    <div class="container py-5" style="margin-top: 80px;">
+        <h2 class="fw-bold text-center mb-4">Categoría: Fútbol</h2>
+        <p class="text-center text-muted mb-5">Letreros personalizados inspirados en tus equipos favoritos ⚽</p>
+
+        <div class="row g-4">
+
+            <!-- PRODUCTO 1 -->
+            <div class="col-md-4">
+                <div class="card product-card shadow">
+                    <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2" alt="Fútbol Neón">
+
+                    <div class="card-body">
+                        <h5 class="fw-bold mb-2">Letrero Neón - Balón Clásico</h5>
+
+                        <p><span class="tag">Material:</span> LED Neón Flexible</p>
+                        <p><span class="tag">Base:</span> Acrílico Transparente</p>
+                        <p class="fw-bold text-success">Precio: $1,450 MXN</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 2 -->
+            <div class="col-md-4">
+                <div class="card product-card shadow">
+                    <img src="https://images.unsplash.com/photo-1543326727-cf6c39e8f84c" alt="Letrero Equipo">
+
+                    <div class="card-body">
+                        <h5 class="fw-bold mb-2">Escudo de Equipo – MDF Laser</h5>
+
+                        <p><span class="tag">Material:</span> MDF 6mm</p>
+                        <p><span class="tag">Acabado:</span> Pintura Profesional</p>
+                        <p class="fw-bold text-success">Precio: $650 MXN</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 3 -->
+            <div class="col-md-4">
+                <div class="card product-card shadow">
+                    <img src="https://images.unsplash.com/photo-1600271886742-f04ed2fd4700" alt="Neón equipo">
+
+                    <div class="card-body">
+                        <h5 class="fw-bold mb-2">Letrero Neón – Nombre del Equipo</h5>
+
+                        <p><span class="tag">Material:</span> LED Neón</p>
+                        <p><span class="tag">Base:</span> Acrílico o MDF</p>
+                        <p class="fw-bold text-success">Precio: $1,900 MXN</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
